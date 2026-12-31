@@ -1,38 +1,12 @@
-# 🌍 TravelSphere
+# Feature: Login
 
-## Project Description
-TravelSphere is a travel booking web application developed using Agile methodology. It allows users to register, log in, browse destinations, and book travel packages. The project demonstrates Agile software development using GitHub feature branches.
+## Description
+Implements secure user login.
 
-## Objectives
-- User Registration
-- User Login
-- Browse Destinations
-- Book Travel Packages
-- Practice Agile Development
+## Features
+- Email Login
+- Password Validation
+- Login Authentication
 
-## Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
-- Markdown
-
-## Branches
-- main
-- feature-login
-- feature-register
-- feature-booking
-- feature-destinations
-
-## Agile Workflow
-Backlog → To Do → In Progress → Review → Done
-
-## Future Enhancements
-- Online Payment
-- Hotel Booking
-- Flight Booking
-- Travel Reviews
-
-## License
-Educational Project – SPPU TYBSc Computer Science
+## User Story
+As a traveler, I want to log in securely so that I can access my account.
