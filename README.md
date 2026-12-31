@@ -1,3 +1,15 @@
+# Feature: Booking
+
+## Description
+Implements travel package booking.
+
+## Features
+- Select Destination
+- Book Package
+- Booking Confirmation
+
+## User Story
+As a traveler, I want to book a travel package so that I can plan my trip.
 feature-register
 # Feature: Register
 
@@ -23,4 +35,3 @@ Implements secure user login.
 
 ## User Story
 As a traveler, I want to log in securely so that I can access my account.
-
